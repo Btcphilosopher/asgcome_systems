@@ -1,0 +1,6 @@
+{
+  "name": "Ashcombe Systems",
+  "description": "Bitcoin-only decentralized terminal storefront, providing secure software tools, organic stabilizers, and underground apparel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
